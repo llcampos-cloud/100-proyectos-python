@@ -130,7 +130,7 @@ python main.py
 | 091 | [Motor 3D con Ursina](04-avanzados/091-motor-3d-ursina/) | 04-avanzados | Terminado |
 | 092 | [Mundo procedural](04-avanzados/092-mundo-procedural/) | 04-avanzados | Terminado |
 | 093 | [Construcción y destrucción](04-avanzados/093-construccion-destruccion/) | 04-avanzados | Terminado |
-| 094 | Jugador y combate | 04-avanzados | Pendiente |
+| 094 | [Jugador y combate](04-avanzados/094-jugador-y-combate/) | 04-avanzados | Terminado |
 | 095 | Enemigos con IA | 04-avanzados | Pendiente |
 | 096 | Interfaz y menús | 04-avanzados | Pendiente |
 | 097 | Servidor multijugador | 04-avanzados | Pendiente |
