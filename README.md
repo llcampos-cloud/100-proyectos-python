@@ -127,7 +127,7 @@ python main.py
 | 088 | [Defensa orbital](04-avanzados/088-defensa-orbital/) | 04-avanzados | Terminado |
 | 089 | [Editor de dibujo](04-avanzados/089-editor-dibujo/) | 04-avanzados | Terminado |
 | 090 | [Juego de memoria](04-avanzados/090-juego-memoria/) | 04-avanzados | Terminado |
-| 091 | Motor 3D con Ursina | 04-avanzados | Pendiente |
+| 091 | [Motor 3D con Ursina](04-avanzados/091-motor-3d-ursina/) | 04-avanzados | Terminado |
 | 092 | Mundo procedural | 04-avanzados | Pendiente |
 | 093 | Construcción y destrucción | 04-avanzados | Pendiente |
 | 094 | Jugador y combate | 04-avanzados | Pendiente |
