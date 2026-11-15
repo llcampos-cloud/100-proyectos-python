@@ -15,6 +15,10 @@ Los proyectos se dividen en cuatro etapas:
 - 03-poo: clases, herencia, encapsulamiento y polimorfismo.
 - 04-avanzados: juegos y aplicaciones visuales e interactivas.
 
+Del 091 al 100, los proyectos forman una serie: cada uno parte del anterior y
+juntos construyen un juego 3D con Ursina, con mundo generado por código,
+construcción y destrucción, enemigos y multijugador en red local.
+
 Cada proyecto tiene su carpeta con un `main.py` y un README que te explica qué
 hace, cómo ejecutarlo y qué vas a practicar.
 
@@ -123,3 +127,13 @@ python main.py
 | 088 | [Defensa orbital](04-avanzados/088-defensa-orbital/) | 04-avanzados | Terminado |
 | 089 | [Editor de dibujo](04-avanzados/089-editor-dibujo/) | 04-avanzados | Terminado |
 | 090 | [Juego de memoria](04-avanzados/090-juego-memoria/) | 04-avanzados | Terminado |
+| 091 | Motor 3D con Ursina | 04-avanzados | Pendiente |
+| 092 | Mundo procedural | 04-avanzados | Pendiente |
+| 093 | Construcción y destrucción | 04-avanzados | Pendiente |
+| 094 | Jugador y combate | 04-avanzados | Pendiente |
+| 095 | Enemigos con IA | 04-avanzados | Pendiente |
+| 096 | Interfaz y menús | 04-avanzados | Pendiente |
+| 097 | Servidor multijugador | 04-avanzados | Pendiente |
+| 098 | Emparejamiento | 04-avanzados | Pendiente |
+| 099 | Guardado y progresión | 04-avanzados | Pendiente |
+| 100 | Battle royale final | 04-avanzados | Pendiente |
