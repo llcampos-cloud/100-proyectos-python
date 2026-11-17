@@ -1,0 +1,7 @@
+# Archivos que crea PyInstaller al construir el ejecutable
+build/
+dist/
+*.spec
+
+# Informe que crea perfilar.py
+perfil_rendimiento.txt

@@ -4,8 +4,17 @@ Pide dos números y una operación, y muestra el resultado. Avisa si intentas
 dividir entre cero o si la operación no es válida.
 """
 
-numero1 = float(input("Escribe el primer número: "))
-numero2 = float(input("Escribe el segundo número: "))
+def pedir_numero(mensaje):
+    while True:
+        entrada = input(mensaje)
+        try:
+            return float(entrada)
+        except ValueError:
+            print("Error: has de escriure un número.")
+
+
+numero1 = pedir_numero("Escribe el primer número: ")
+numero2 = pedir_numero("Escribe el segundo número: ")
 operacion = input("Escribe la operación (+, -, *, /): ")
 
 print()

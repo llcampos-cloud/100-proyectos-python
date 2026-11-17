@@ -4,6 +4,10 @@ Una ruta de 100 proyectos para aprender Python desde cero, del más sencillo al
 más avanzado. Cada proyecto usa solo lo que ya viste en los anteriores, así que
 lo mejor es seguirlos en orden.
 
+**Reto completado: los 100 proyectos están terminados.** La ruta empieza con
+un "Hola mundo" y termina con Último Bloque, un battle royale en 3D con
+mundo generado por código, construcción, bots y multijugador en red local.
+
 ## Cómo está organizado
 
 Los proyectos se dividen en cuatro etapas:
@@ -33,7 +37,18 @@ cd 100-proyectos-python/01-fundamentos/001-hola-mundo
 python main.py
 ```
 
+## Recorre la ruta desde el principio
+
+Si estás empezando, no saltes al final: el juego del proyecto 100 usa todo
+lo que se presenta en los 99 anteriores. Empieza por el
+[001](01-fundamentos/001-hola-mundo/), lee su README, ejecútalo y cámbialo
+hasta entender cada línea. Cada proyecto agrega solo una o dos ideas nuevas,
+así que avanzar uno por uno es la forma más corta de llegar. Cuando algo no
+salga, vuelve al proyecto donde se presentó ese concepto.
+
 ## Progreso
+
+Los 100 proyectos están terminados.
 
 | #   | Proyecto   | Etapa          | Estado |
 |-----|------------|----------------|--------|
@@ -136,4 +151,4 @@ python main.py
 | 097 | [Servidor multijugador](04-avanzados/097-servidor-multijugador/) | 04-avanzados | Terminado |
 | 098 | [Emparejamiento](04-avanzados/098-emparejamiento/) | 04-avanzados | Terminado |
 | 099 | [Guardado y progresión](04-avanzados/099-guardado-y-progresion/) | 04-avanzados | Terminado |
-| 100 | Battle royale final | 04-avanzados | Pendiente |
+| 100 | [Battle royale final](04-avanzados/100-battle-royale-final/) | 04-avanzados | Terminado |
