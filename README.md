@@ -133,7 +133,7 @@ python main.py
 | 094 | [Jugador y combate](04-avanzados/094-jugador-y-combate/) | 04-avanzados | Terminado |
 | 095 | [Enemigos con IA](04-avanzados/095-enemigos-ia/) | 04-avanzados | Terminado |
 | 096 | [Interfaz y menús](04-avanzados/096-interfaz-y-menus/) | 04-avanzados | Terminado |
-| 097 | Servidor multijugador | 04-avanzados | Pendiente |
+| 097 | [Servidor multijugador](04-avanzados/097-servidor-multijugador/) | 04-avanzados | Terminado |
 | 098 | Emparejamiento | 04-avanzados | Pendiente |
 | 099 | Guardado y progresión | 04-avanzados | Pendiente |
 | 100 | Battle royale final | 04-avanzados | Pendiente |
