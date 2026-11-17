@@ -135,5 +135,5 @@ python main.py
 | 096 | [Interfaz y menús](04-avanzados/096-interfaz-y-menus/) | 04-avanzados | Terminado |
 | 097 | [Servidor multijugador](04-avanzados/097-servidor-multijugador/) | 04-avanzados | Terminado |
 | 098 | [Emparejamiento](04-avanzados/098-emparejamiento/) | 04-avanzados | Terminado |
-| 099 | Guardado y progresión | 04-avanzados | Pendiente |
+| 099 | [Guardado y progresión](04-avanzados/099-guardado-y-progresion/) | 04-avanzados | Terminado |
 | 100 | Battle royale final | 04-avanzados | Pendiente |
